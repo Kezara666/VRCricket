@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sweet Spot Cricket VR</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #0b1220; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #eef3ff; }
+    canvas { display: block; touch-action: none; }
+    #hud {
+      position: fixed; top: 12px; left: 12px; max-width: 360px;
+      background: rgba(10, 16, 30, 0.78); border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px; padding: 12px 14px; backdrop-filter: blur(6px);
+      user-select: none;
+    }
+    #hud h1 { margin: 0 0 2px; font-size: 18px; letter-spacing: 0.02em; }
+    #hud h1 span { color: #ffd24a; }
+    #hud .sub { margin: 0 0 10px; font-size: 12px; color: #a9b6d3; }
+    #hud .row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+    #hud button {
+      font: inherit; font-size: 13px; color: #eef3ff; cursor: pointer;
+      background: #1c2842; border: 1px solid #33456d; border-radius: 8px; padding: 6px 10px;
+    }
+    #hud button:hover { background: #26365a; }
+    #hud button.primary { background: #ffd24a; color: #1a1400; border-color: #ffd24a; font-weight: 700; }
+    #hud button.vr { background: #3a7bff; border-color: #3a7bff; font-weight: 700; }
+    #hud button:disabled { opacity: 0.45; cursor: default; }
+    #hud .tips { margin: 0; padding-left: 16px; font-size: 12px; line-height: 1.5; color: #c4cee6; }
+    #hud kbd { background: #26304a; border-radius: 4px; padding: 0 4px; font-size: 11px; }
+    #toggle { position: fixed; top: 12px; right: 12px; }
+  </style>
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <div id="hud">
+    <h1>Sweet Spot <span>Cricket</span> VR</h1>
+    <p class="sub">Batting nets in your browser. WebXR on Quest, mouse on desktop.</p>
+    <div class="row">
+      <button id="bBowl" class="primary">Bowl (Space)</button>
+      <button id="bVR" class="vr" disabled>Checking VR…</button>
+    </div>
+    <div class="row">
+      <button id="bMode">Mode: Nets</button>
+      <button id="bDiff">Level: Easy</button>
+      <button id="bHand">Bats: Right</button>
+      <button id="bView">View: Batter</button>
+      <button id="bAuto">Auto-bowl: On</button>
+    </div>
+    <ul class="tips">
+      <li>Move the mouse <b>up</b> to lift the bat, then <b>flick it down</b> to swing.</li>
+      <li>Mouse left/right angles the bat face. The bat follows the ball's line for you.</li>
+      <li>Late swing = lofted shot. Early swing = along the ground.</li>
+      <li>Keys: <kbd>Space</kbd> bowl, <kbd>M</kbd> mode, <kbd>L</kbd> level, <kbd>H</kbd> hand, <kbd>C</kbd> view, <kbd>A</kbd> auto.</li>
+    </ul>
+  </div>
+  <script type="module" src="./engine.js"></script>
+</body>
+</html>

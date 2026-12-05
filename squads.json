@@ -1,0 +1,136 @@
+{
+  "_note": "Squads are editable. Roles: bat, wk, ar, bowl. Bowling styles: RF/RFM/RM (right-arm pace), LF/LFM (left-arm pace), OB (off-spin), LB (leg-spin), SLA (left-arm orthodox), LWS (left-arm wrist spin). kmh = usual bowling speed. International sides are recent white-ball XIs (as of mid-2026, check for changes); IPL sides are 2025-season XIs.",
+  "competitions": [
+    {
+      "id": "intl", "name": "International",
+      "teams": [
+        { "id": "IND", "name": "India", "color": "#1f5fd0", "strength": 92, "players": [
+          ["Rohit Sharma", "bat"], ["Shubman Gill", "bat"], ["Virat Kohli", "bat"], ["Shreyas Iyer", "bat"], ["KL Rahul", "wk"],
+          ["Hardik Pandya", "ar", "RFM", 136], ["Ravindra Jadeja", "ar", "SLA", 92], ["Axar Patel", "ar", "SLA", 90],
+          ["Kuldeep Yadav", "bowl", "LWS", 84], ["Mohammed Siraj", "bowl", "RF", 140], ["Jasprit Bumrah", "bowl", "RF", 142] ] },
+        { "id": "AUS", "name": "Australia", "color": "#f2c230", "strength": 91, "players": [
+          ["Travis Head", "bat", "OB", 85], ["Mitchell Marsh", "ar", "RFM", 132], ["Steve Smith", "bat"], ["Marnus Labuschagne", "bat"], ["Cameron Green", "ar", "RFM", 138],
+          ["Glenn Maxwell", "ar", "OB", 88], ["Josh Inglis", "wk"], ["Pat Cummins", "bowl", "RF", 140],
+          ["Mitchell Starc", "bowl", "LF", 145], ["Adam Zampa", "bowl", "LB", 86], ["Josh Hazlewood", "bowl", "RF", 137] ] },
+        { "id": "ENG", "name": "England", "color": "#3b7bd6", "strength": 88, "players": [
+          ["Ben Duckett", "bat"], ["Phil Salt", "bat"], ["Joe Root", "bat", "OB", 84], ["Harry Brook", "bat"], ["Jos Buttler", "wk"],
+          ["Ben Stokes", "ar", "RFM", 135], ["Liam Livingstone", "ar", "LB", 84], ["Jacob Bethell", "ar", "SLA", 88],
+          ["Jofra Archer", "bowl", "RF", 145], ["Adil Rashid", "bowl", "LB", 85], ["Mark Wood", "bowl", "RF", 148] ] },
+        { "id": "PAK", "name": "Pakistan", "color": "#0d7a3a", "strength": 84, "players": [
+          ["Saim Ayub", "bat", "OB", 84], ["Fakhar Zaman", "bat"], ["Babar Azam", "bat"], ["Mohammad Rizwan", "wk"], ["Salman Ali Agha", "ar", "OB", 86],
+          ["Khushdil Shah", "ar", "SLA", 88], ["Mohammad Nawaz", "ar", "SLA", 90], ["Shaheen Shah Afridi", "bowl", "LF", 142],
+          ["Haris Rauf", "bowl", "RF", 148], ["Naseem Shah", "bowl", "RF", 144], ["Abrar Ahmed", "bowl", "LB", 86] ] },
+        { "id": "SA", "name": "South Africa", "color": "#0f6e4a", "strength": 88, "players": [
+          ["Quinton de Kock", "wk"], ["Aiden Markram", "ar", "OB", 86], ["Temba Bavuma", "bat"], ["Tristan Stubbs", "bat"], ["Dewald Brevis", "bat"],
+          ["David Miller", "bat"], ["Marco Jansen", "ar", "LF", 140], ["Keshav Maharaj", "bowl", "SLA", 88],
+          ["Kagiso Rabada", "bowl", "RF", 145], ["Lungi Ngidi", "bowl", "RFM", 138], ["Anrich Nortje", "bowl", "RF", 148] ] },
+        { "id": "NZ", "name": "New Zealand", "color": "#22262e", "strength": 86, "players": [
+          ["Devon Conway", "bat"], ["Rachin Ravindra", "ar", "SLA", 88], ["Kane Williamson", "bat"], ["Daryl Mitchell", "bat"], ["Tom Latham", "wk"],
+          ["Glenn Phillips", "ar", "OB", 88], ["Michael Bracewell", "ar", "OB", 86], ["Mitchell Santner", "bowl", "SLA", 88],
+          ["Matt Henry", "bowl", "RFM", 138], ["Lockie Ferguson", "bowl", "RF", 150], ["Trent Boult", "bowl", "LFM", 138] ] },
+        { "id": "SL", "name": "Sri Lanka", "color": "#1b3f9a", "strength": 80, "players": [
+          ["Pathum Nissanka", "bat"], ["Kusal Mendis", "wk"], ["Kusal Perera", "bat"], ["Kamindu Mendis", "ar", "OB", 86], ["Charith Asalanka", "bat", "OB", 85],
+          ["Janith Liyanage", "ar", "RM", 125], ["Wanindu Hasaranga", "ar", "LB", 90], ["Dunith Wellalage", "ar", "SLA", 88],
+          ["Maheesh Theekshana", "bowl", "OB", 90], ["Dushmantha Chameera", "bowl", "RF", 145], ["Matheesha Pathirana", "bowl", "RF", 148] ] },
+        { "id": "WI", "name": "West Indies", "color": "#7a1f33", "strength": 78, "players": [
+          ["Brandon King", "bat"], ["Evin Lewis", "bat"], ["Shai Hope", "wk"], ["Sherfane Rutherford", "bat"], ["Rovman Powell", "bat"],
+          ["Roston Chase", "ar", "OB", 86], ["Jason Holder", "ar", "RFM", 132], ["Romario Shepherd", "ar", "RFM", 136],
+          ["Akeal Hosein", "bowl", "SLA", 90], ["Alzarri Joseph", "bowl", "RF", 145], ["Shamar Joseph", "bowl", "RF", 146] ] },
+        { "id": "AFG", "name": "Afghanistan", "color": "#2257c4", "strength": 80, "players": [
+          ["Rahmanullah Gurbaz", "wk"], ["Ibrahim Zadran", "bat"], ["Sediqullah Atal", "bat"], ["Hashmatullah Shahidi", "bat"], ["Azmatullah Omarzai", "ar", "RFM", 134],
+          ["Mohammad Nabi", "ar", "OB", 88], ["Gulbadin Naib", "ar", "RM", 125], ["Rashid Khan", "bowl", "LB", 95],
+          ["Noor Ahmad", "bowl", "LWS", 85], ["Mujeeb Ur Rahman", "bowl", "OB", 88], ["Fazalhaq Farooqi", "bowl", "LFM", 138] ] },
+        { "id": "BAN", "name": "Bangladesh", "color": "#0a6b4f", "strength": 76, "players": [
+          ["Tanzid Hasan", "bat"], ["Litton Das", "wk"], ["Najmul Hossain Shanto", "bat"], ["Towhid Hridoy", "bat"], ["Mehidy Hasan Miraz", "ar", "OB", 86],
+          ["Jaker Ali", "bat"], ["Rishad Hossain", "bowl", "LB", 86], ["Tanzim Hasan Sakib", "bowl", "RFM", 136],
+          ["Taskin Ahmed", "bowl", "RF", 140], ["Mustafizur Rahman", "bowl", "LFM", 132], ["Shoriful Islam", "bowl", "LFM", 136] ] }
+      ]
+    },
+    {
+      "id": "ipl", "name": "IPL (2025 squads)",
+      "teams": [
+        { "id": "CSK", "name": "Chennai Super Kings", "color": "#f5c518", "strength": 84, "players": [
+          ["Ruturaj Gaikwad", "bat"], ["Ayush Mhatre", "bat"], ["Devon Conway", "bat"], ["Shivam Dube", "ar", "RM", 125], ["Dewald Brevis", "bat"],
+          ["Ravindra Jadeja", "ar", "SLA", 92], ["MS Dhoni", "wk"], ["Noor Ahmad", "bowl", "LWS", 85],
+          ["Anshul Kamboj", "bowl", "RFM", 135], ["Khaleel Ahmed", "bowl", "LFM", 135], ["Matheesha Pathirana", "bowl", "RF", 148] ] },
+        { "id": "MI", "name": "Mumbai Indians", "color": "#0a4fa8", "strength": 89, "players": [
+          ["Rohit Sharma", "bat"], ["Ryan Rickelton", "wk"], ["Suryakumar Yadav", "bat"], ["Tilak Varma", "bat"], ["Hardik Pandya", "ar", "RFM", 136],
+          ["Naman Dhir", "bat"], ["Will Jacks", "ar", "OB", 85], ["Mitchell Santner", "bowl", "SLA", 88],
+          ["Deepak Chahar", "bowl", "RM", 130], ["Trent Boult", "bowl", "LFM", 138], ["Jasprit Bumrah", "bowl", "RF", 142] ] },
+        { "id": "RCB", "name": "Royal Challengers Bengaluru", "color": "#c8102e", "strength": 89, "players": [
+          ["Virat Kohli", "bat"], ["Phil Salt", "bat"], ["Rajat Patidar", "bat"], ["Liam Livingstone", "ar", "LB", 84], ["Jitesh Sharma", "wk"],
+          ["Tim David", "bat"], ["Romario Shepherd", "ar", "RFM", 136], ["Krunal Pandya", "ar", "SLA", 90],
+          ["Bhuvneshwar Kumar", "bowl", "RM", 132], ["Josh Hazlewood", "bowl", "RF", 137], ["Yash Dayal", "bowl", "LFM", 134] ] },
+        { "id": "KKR", "name": "Kolkata Knight Riders", "color": "#3b2470", "strength": 84, "players": [
+          ["Sunil Narine", "ar", "OB", 90], ["Quinton de Kock", "wk"], ["Ajinkya Rahane", "bat"], ["Angkrish Raghuvanshi", "bat"], ["Venkatesh Iyer", "bat"],
+          ["Rinku Singh", "bat"], ["Andre Russell", "ar", "RF", 140], ["Ramandeep Singh", "ar", "RM", 125],
+          ["Varun Chakaravarthy", "bowl", "LB", 92], ["Harshit Rana", "bowl", "RF", 140], ["Vaibhav Arora", "bowl", "RFM", 134] ] },
+        { "id": "SRH", "name": "Sunrisers Hyderabad", "color": "#f26a1b", "strength": 85, "players": [
+          ["Travis Head", "bat"], ["Abhishek Sharma", "ar", "SLA", 88], ["Ishan Kishan", "bat"], ["Heinrich Klaasen", "wk"], ["Nitish Kumar Reddy", "ar", "RM", 130],
+          ["Aniket Verma", "bat"], ["Pat Cummins", "bowl", "RF", 140], ["Harshal Patel", "bowl", "RM", 125],
+          ["Zeeshan Ansari", "bowl", "LB", 86], ["Mohammed Shami", "bowl", "RF", 140], ["Jaydev Unadkat", "bowl", "LFM", 128] ] },
+        { "id": "RR", "name": "Rajasthan Royals", "color": "#e5267f", "strength": 82, "players": [
+          ["Yashasvi Jaiswal", "bat"], ["Vaibhav Suryavanshi", "bat"], ["Sanju Samson", "wk"], ["Nitish Rana", "bat"], ["Riyan Parag", "ar", "LB", 85],
+          ["Dhruv Jurel", "bat"], ["Shimron Hetmyer", "bat"], ["Wanindu Hasaranga", "bowl", "LB", 90],
+          ["Jofra Archer", "bowl", "RF", 145], ["Maheesh Theekshana", "bowl", "OB", 90], ["Sandeep Sharma", "bowl", "RM", 128] ] },
+        { "id": "DC", "name": "Delhi Capitals", "color": "#17449b", "strength": 85, "players": [
+          ["Faf du Plessis", "bat"], ["Abishek Porel", "bat"], ["KL Rahul", "wk"], ["Karun Nair", "bat"], ["Axar Patel", "ar", "SLA", 90],
+          ["Tristan Stubbs", "bat"], ["Ashutosh Sharma", "bat"], ["Vipraj Nigam", "bowl", "LB", 86],
+          ["Mitchell Starc", "bowl", "LF", 145], ["Kuldeep Yadav", "bowl", "LWS", 84], ["Mukesh Kumar", "bowl", "RFM", 132] ] },
+        { "id": "PBKS", "name": "Punjab Kings", "color": "#d71920", "strength": 87, "players": [
+          ["Priyansh Arya", "bat"], ["Prabhsimran Singh", "wk"], ["Shreyas Iyer", "bat"], ["Josh Inglis", "bat"], ["Nehal Wadhera", "bat"],
+          ["Shashank Singh", "bat"], ["Marcus Stoinis", "ar", "RM", 130], ["Azmatullah Omarzai", "ar", "RFM", 134],
+          ["Marco Jansen", "bowl", "LF", 140], ["Yuzvendra Chahal", "bowl", "LB", 84], ["Arshdeep Singh", "bowl", "LFM", 135] ] },
+        { "id": "GT", "name": "Gujarat Titans", "color": "#1c2a48", "strength": 87, "players": [
+          ["Sai Sudharsan", "bat"], ["Shubman Gill", "bat"], ["Jos Buttler", "wk"], ["Shahrukh Khan", "bat"], ["Rahul Tewatia", "bat"],
+          ["Washington Sundar", "ar", "OB", 88], ["Rashid Khan", "bowl", "LB", 95], ["Sai Kishore", "bowl", "SLA", 88],
+          ["Mohammed Siraj", "bowl", "RF", 140], ["Prasidh Krishna", "bowl", "RF", 140], ["Kagiso Rabada", "bowl", "RF", 145] ] },
+        { "id": "LSG", "name": "Lucknow Super Giants", "color": "#2a63d4", "strength": 82, "players": [
+          ["Mitchell Marsh", "bat"], ["Aiden Markram", "ar", "OB", 86], ["Nicholas Pooran", "bat"], ["Rishabh Pant", "wk"], ["Ayush Badoni", "bat"],
+          ["David Miller", "bat"], ["Abdul Samad", "bat"], ["Shardul Thakur", "bowl", "RM", 132],
+          ["Ravi Bishnoi", "bowl", "LB", 92], ["Digvesh Rathi", "bowl", "LB", 88], ["Avesh Khan", "bowl", "RFM", 138] ] }
+      ]
+    }
+  ],
+  "moments": [
+    { "id": "kolkata16", "title": "Kolkata 2016: 19 off the last over",
+      "sub": "World T20 final. West Indies need 19 off 6 to win.",
+      "bat": "WI", "bowl": "ENG", "batColor": "#7a1f33", "bowlColor": "#3b7bd6",
+      "score": [137, 6], "overs": 20, "ballsLeft": 6, "target": 156,
+      "striker": "Carlos Brathwaite", "nonStriker": "Marlon Samuels", "toCome": ["Sulieman Benn", "Samuel Badree", "Jerome Taylor"],
+      "attack": [["Ben Stokes", "RFM", 135]] },
+    { "id": "lords19", "title": "Lord's 2019: 15 off the final over",
+      "sub": "World Cup final. England need 15 off 6, two wickets left.",
+      "bat": "ENG", "bowl": "NZ", "batColor": "#3b7bd6", "bowlColor": "#22262e",
+      "score": [227, 8], "overs": 50, "ballsLeft": 6, "target": 242,
+      "striker": "Ben Stokes", "nonStriker": "Adil Rashid", "toCome": ["Mark Wood"],
+      "attack": [["Trent Boult", "LFM", 138]] },
+    { "id": "mcg22", "title": "MCG 2022: 16 off the last over",
+      "sub": "T20 World Cup. India need 16 off 6 against Pakistan.",
+      "bat": "IND", "bowl": "PAK", "batColor": "#1f5fd0", "bowlColor": "#0d7a3a",
+      "score": [144, 4], "overs": 20, "ballsLeft": 6, "target": 160,
+      "striker": "Hardik Pandya", "nonStriker": "Virat Kohli", "toCome": ["Dinesh Karthik", "Ravichandran Ashwin", "Bhuvneshwar Kumar", "Arshdeep Singh", "Mohammed Shami"],
+      "attack": [["Mohammad Nawaz", "SLA", 90]] },
+    { "id": "colombo18", "title": "Colombo 2018: 12 off the last over",
+      "sub": "Nidahas Trophy final. India need 12 off 6 against Bangladesh.",
+      "bat": "IND", "bowl": "BAN", "batColor": "#1f5fd0", "bowlColor": "#0a6b4f",
+      "score": [155, 5], "overs": 20, "ballsLeft": 6, "target": 167,
+      "striker": "Vijay Shankar", "nonStriker": "Dinesh Karthik", "toCome": ["Washington Sundar", "Shardul Thakur", "Yuzvendra Chahal", "Jaydev Unadkat"],
+      "attack": [["Soumya Sarkar", "RM", 122]] },
+    { "id": "ahmedabad23", "title": "Ahmedabad 2023: 13 off the last over",
+      "sub": "IPL final (15 overs, rain). Chennai need 13 off 6 against Gujarat.",
+      "bat": "CSK", "bowl": "GT", "batColor": "#f5c518", "bowlColor": "#1c2a48",
+      "score": [158, 5], "overs": 15, "ballsLeft": 6, "target": 171,
+      "striker": "Shivam Dube", "nonStriker": "Ravindra Jadeja", "toCome": ["Deepak Chahar", "Tushar Deshpande", "Maheesh Theekshana", "Matheesha Pathirana"],
+      "attack": [["Mohit Sharma", "RM", 128]] },
+    { "id": "barbados24", "title": "Barbados 2024: 30 off 30",
+      "sub": "T20 World Cup final. South Africa need 30 off 30 against India.",
+      "bat": "SA", "bowl": "IND", "batColor": "#0f6e4a", "bowlColor": "#1f5fd0",
+      "score": [147, 4], "overs": 20, "ballsLeft": 30, "target": 177,
+      "striker": "Heinrich Klaasen", "nonStriker": "David Miller", "toCome": ["Marco Jansen", "Keshav Maharaj", "Kagiso Rabada", "Anrich Nortje", "Tabraiz Shamsi"],
+      "attack": [["Jasprit Bumrah", "RF", 142], ["Hardik Pandya", "RFM", 136], ["Jasprit Bumrah", "RF", 142], ["Arshdeep Singh", "LFM", 135], ["Hardik Pandya", "RFM", 136]] },
+    { "id": "superover", "title": "Super Over: 16 to win",
+      "sub": "Pick your batters from the squad you last played as. One over, two wickets.",
+      "superOver": true, "overs": 1, "ballsLeft": 6, "need": 16, "wktsInHand": 2 }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "cricket",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8080"],
+      "port": 8080
+    },
+    {
+      "name": "cricket-hot",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-c", "import os,runpy; os.environ['PLAIN']='1'; runpy.run_path('serve_https.py', run_name='__main__')"],
+      "port": 8090
+    }
+  ]
+}

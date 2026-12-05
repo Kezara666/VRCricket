@@ -1,0 +1,10 @@
+{
+  "zoneQ": { "middle": 0.45, "high": 0.28, "toe": 0.16, "edge": 0.2, "handle": 0.08 },
+  "maxBatSpeed": 32,
+  "batPower": 2.0,
+  "speedScale": 0.85,
+  "countdown": 1.5,
+  "resultPause": 2.4,
+  "heightAdjust": 0.22,
+  "lineAdjust": -0.27
+}
